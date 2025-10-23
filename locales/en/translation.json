@@ -1,0 +1,34 @@
+{
+    "header": {
+        "title": "title",
+        "home": "home",
+        "products": "products",
+        "about": "about",
+        "process": "process",
+        "testimonials": "testimonials",
+        "contact": "contact",
+        "inquire": "inquire",
+        "closeMenu": "closeMenu",
+        "openMenu": "openMenu"
+    },
+    "footer": {
+        "copyright": "copyright",
+        "clock": "clock",
+        "clock2": "clock2",
+        "terms": "terms",
+        "privacy": "privacy",
+        "cookie": "cookie",
+        "about": "about",
+        "contact": "contact",
+        "products": "products",
+        "links": "links",
+        "address": "address",
+        "aboutext": "aboutext"
+    },
+    "home": {
+        "title": "123",
+        "subtitle": "本格的な日本食品を世界中に提供する国際貿易会社です。伝統と品質を重んじる日本の味をお届けします。",
+        "cta1": "製品を見る",
+        "cta2": "会社を知る"
+    }
+}
